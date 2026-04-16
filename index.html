@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Document</title>
+
+    <link
+      rel="stylesheet"
+      href="output.css"
+    />
+  </head>
+  <body class="bg-black text-white">
+    <section class="py-6 px-4 sticky top-0 w-full">
+      <nav class="flex justify-between">
+        <div>
+          <h1>Logo</h1>
+        </div>
+
+        <div class="hidden">
+          <ul>
+            <li>About</li>
+            <li>Service</li>
+            <li>Our Work</li>
+            <li>Team</li>
+          </ul>
+        </div>
+
+        <button
+          class="md:hidden"
+          id="burger-button"
+        >
+          <img
+            src="./assets/svg/burger.svg"
+            alt="navigation-sidebar"
+            class="w-6 h-6"
+          />
+        </button>
+        <button class="hidden md:block">
+          <p>Contact Us</p>
+        </button>
+      </nav>
+    </section>
+    <section
+      id="hidden-bar"
+      class="flex flex-col py-6 px-4 absolute opacity-0 bg-black w-full"
+    >
+      <div class="flex flex-col gap-3">
+        <a
+          href="#"
+          class="py-2"
+          >About</a
+        >
+        <a
+          href="#"
+          class="py-2"
+          >Service</a
+        >
+        <a
+          href="#"
+          class="py-2"
+          >Our Work</a
+        >
+        <a
+          href="#"
+          class="py-2"
+          >Team</a
+        >
+      </div>
+
+      <button class="bg-[#421ABC] p-2 rounded-full h-12">Contact Us</button>
+    </section>
+
+    <section
+      id="hero"
+      class="h-800"
+    >
+      <div>hallo</div>
+    </section>
+
+    <script src="index.js"></script>
+  </body>
+</html>
